@@ -1,5 +1,9 @@
 # SoloBeauté MCP
 
+[![CI](https://github.com/jasperbug/solobeaute-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/jasperbug/solobeaute-mcp/actions/workflows/ci.yml)
+[![Node >=22.12](https://img.shields.io/badge/node-%3E%3D22.12-blue)](https://nodejs.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A read-only [Model Context Protocol](https://modelcontextprotocol.io/) server that lets AI agents find beauty workspaces, check free time slots and discover beauty professionals in Taiwan.
 
 [SoloBeauté](https://www.solobeaute.com) is a Taiwanese beauty marketplace app for iOS and Android. Hosts list equipped workspaces, independent beauty professionals rent them by the hour, and professionals can publish profiles of their services.
@@ -198,6 +202,10 @@ examples/agent.ts       OpenAI Agents SDK example
 evals/                  Agent evaluation cases and runner
 test/                   Offline tests
 ```
+
+## Author
+
+Built by [Jasper Tsai](https://github.com/jasperbug) ([LinkedIn](https://www.linkedin.com/in/jasper850903)).
 
 ## License
 
